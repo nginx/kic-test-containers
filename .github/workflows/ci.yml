@@ -267,7 +267,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Create/Update Draft
-        uses: lucacome/draft-release@79e6ec7db3f1de9d330fdc716e45841c99a78196 # v2.2.1
+        uses: lucacome/draft-release@08f1af054ed446630440d177e1015a517500e97c # v2.2.3
         with:
           minor-label: "enhancement"
           major-label: "change"
