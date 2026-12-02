@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.26
+# syntax=docker/dockerfile:1.29
 FROM python:3.14-alpine
 
 COPY nap-dos/flaskserver.py .
