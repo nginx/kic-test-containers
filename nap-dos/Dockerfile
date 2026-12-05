@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.29
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 
 COPY nap-dos/flaskserver.py .
 COPY nap-dos/requirements.txt .
